@@ -1,0 +1,143 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+ /* nav ul{
+    width: 100%;
+    height: auto;
+    position: fixed;
+    top: 0%;
+    background: #565353;
+}
+ul li{
+display: inline-block;
+}
+ li a{
+    display: grid;
+    text-decoration: none;
+    list-style-type: none;
+    color:aliceblue;
+    font-size: 1.2em;
+    padding: 10px;
+    font-family: monospace ,' sans-serif';
+    margin: 3px;    
+}
+.sub{
+    padding: 10px;
+    margin: 5px;
+    font-family: "Audiowide",sans-serif;
+    color: chartreuse;
+    text-align: center;
+    justify-content: center;
+}
+.sofia{
+    font-size: 30px;
+    font-family: "Sofia",sans-serif;
+}
+.tri{
+    color:aqua;
+    justify-content: center;
+    text-align: center;
+    font-family: "Trirong" , serif;
+}
+
+.hover {
+    border-radius: 10px;
+    font-size: x-large;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    background: #c2aaaa;
+}
+.hover:visited{
+    background-color: aqua;
+}
+.hover:hover{
+    background: #64a782;
+    color: aliceblue;
+}
+.section2{
+    padding: 10px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.imgbox img{
+    height: 11em;
+    width: 200px;
+}
+button{
+    padding: 10px;
+    width: 70px;
+    margin: 14px;
+} 
+ .max{
+    position: absolute;
+    padding: 10px;
+    border: 2px solid;
+    width: 70em;
+   
+    top: 100%;
+    height: 8.2em;
+}
+.width {
+    border: 1px solid;
+    padding: 4px;
+    width: 470px;
+    margin: 10px;
+    border-radius:10px ;
+}
+.max-width{
+    border-radius: 10px;
+    padding: 4px;
+    margin: 10px;
+    max-width: 470px;
+    border: 1px solid;
+}
+.clearfix::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+.box{
+    width: 33.33%;
+    padding: 50px;
+    float: left;
+}
+.img-container{
+    width: 33.33%;
+    float: left;
+    padding: 5px;
+} */
+div.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+div.gallery-item {
+    margin: 5px;
+    border:1px solid #ccc;
+    width: calc(25% - 20%);
+}
+div.gallery-item:hover{
+    border: 1px solid #777;
+}
+div.gallery-item img {
+    width: 100%;
+    height: auto;
+}
+div.gallery-item, 
+div.desc{
+    padding: 15px;
+    text-align: center;
+}
+@media only screen and (max-width:768px){
+    div.gallery-item{
+        width: calc(50% - 20px);
+    }
+}
+@media only screen and (max-width: 480px){
+    div.gallery-item {
+        width: calc(100% - 20px);
+    }
+}

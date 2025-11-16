@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+    <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia&effect=neon|outline|emboss|shadow-multiple"> -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia|Audiowide|Trirong">
+        <title>CSS Projects</title>
+</head>
+<body>
+        <section class="sect1">
+        <nav>
+        <ul>
+            <li><a href="#icon">Home</a> </li>
+            <li><a href="#icon">Links</a> </li>
+            <li><a href="#icon">Lists</a> </li>
+            <li><a href="#icon">Tables</a> </li>
+        </ul>
+        </nav>
+                <i class="material material-icons">attachment</i>
+    <a href="default.asp" target="_blank" class="hover">click me!</a>
+    <a  rel="google.com" href="https://www.google.com" target="_blank" class="hover">click me!</a>
+        <div class="fas">
+            <i class="material material-icons" style="font-size: 30px;color: blue;">clouds</i>
+            <i class="material material-icons">computer</i>
+            <i class="material material-icons">traffic</i>
+            <i class="material material-icons">table</i>
+            <i class="material material-icons">home</i>
+            <i class="material material-icons">chair</i>
+            <i class="material material-icons">man</i>
+            <i class="material material-icons">male</i>
+            <i class="material material-icons">woman</i>
+            <i class="material material-icons">train</i>
+            <i class="material material-icons">keyboard</i>
+            <i class="material material-icons">key</i>
+            <i class="material material-icons">lock</i>
+            <i class="material material-icons">face</i>
+            <i class="material material-icons">USA</i>
+            <i class="material material-icons">code</i>
+            <i class="material material-icons">star</i>
+            <i class="material material-icons">water</i>
+            <i class="material material-icons">school</i>
+            <i class="material material-icons">country</i>
+            <i class="material material-icons">company</i>
+        </div>
+        <h3 class="sub">ICONS , LINK, LIST AND TABLE</h3>
+        <p class="tri">Read The Articles 121-210-192</p>
+        <p class="sofia">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quas sequi modi obcaecati commodi accusantium aliquam. Explicabo unde accusamus dicta repellat? Facere odit, alias cum delectus error aliquid ratione id aut commodi quos corporis!</p>
+            </section>
+<section class="section2">
+    <div class="imgbox" id="imgbox1">
+  <img src="/assets\images\OIP (1).jpeg">
+  <button onclick="removeElement()">Remove</button>
+    </div>
+
+    <div class="imgbox" id="imgbox2">
+        <img src="\assets\images\OIP (2).jpeg">
+        <button onclick="changeVisibility()">Hide</button>
+    </div>
+    <div class="imgbox" id="imgbox3">
+        <img src="\assets\images\OIP (3).jpeg">
+        <button onclick="resetElement()">Reset all</button>
+    </div>
+    <div class="max">
+        <div class="width">
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing  accusamus?</p>
+        </div>
+        <div class="max-width">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda.</div>
+    </div>
+</section>
+<script>
+    function removeElement(){
+        document.getElementById('imgbox1').style.display = 'none';
+    }
+    function changeVisibility(){
+        document.getElementById('imgbox2').style.visibility = 'hidden';
+    }
+    function resetElement(){
+        document.getElementById('imgbox1').style.display = 'block';
+        document.getElementById('imgbox2').style.visibility = 'visible';
+    }
+</script>
+</body>
+</html>
